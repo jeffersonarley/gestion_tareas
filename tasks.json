@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "Comprar víveres",
+    "description": "Leche, pan y huevos.",
+    "done": false
+  },
+  {
+    "id": 2,
+    "name": "Revisar código",
+    "description": "Verificar la ruta POST.",
+    "done": true
+  }
+]

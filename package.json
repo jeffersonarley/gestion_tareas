@@ -1,0 +1,23 @@
+{
+  "name": "gestion_tareas",
+  "version": "1.0.0",
+  "description": "",
+  "main": "sever.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeffersonarley/gestion_tareas.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jeffersonarley/gestion_tareas/issues"
+  },
+  "homepage": "https://github.com/jeffersonarley/gestion_tareas#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
